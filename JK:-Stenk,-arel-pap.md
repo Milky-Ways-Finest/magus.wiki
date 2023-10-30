@@ -19,5 +19,5 @@ blabla
 ...
 
 ### Mágia, Pszi
-MP: 56
+MP: 56\
 Ψp: ???
