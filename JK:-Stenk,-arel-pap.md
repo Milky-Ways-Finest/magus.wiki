@@ -11,3 +11,12 @@ blabla
 
 ## Értékek
 ...
+
+### Tulajdonságok
+...
+
+### Képzettségek
+
+### Mágia, Pszi
+MP: 56
+Ψp: ???
