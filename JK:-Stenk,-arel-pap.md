@@ -16,6 +16,7 @@ blabla
 ...
 
 ### Képzettségek
+...
 
 ### Mágia, Pszi
 MP: 56
