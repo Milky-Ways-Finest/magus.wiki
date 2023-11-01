@@ -9,3 +9,5 @@ Cuccaink M.A.G.U.S. szerepjátékhoz.
 ## Játékos karakterek - versenyre
 
 [Stenk, Arel pap](./JK:-Stenk,-arel-pap)
+
+[Miki, fejvadász](./Miki,-fejvad%C3%A1sz)
