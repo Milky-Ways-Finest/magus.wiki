@@ -2,6 +2,8 @@ Cuccaink M.A.G.U.S. szerepjátékhoz.
 
 ## Doksik
 
+[M.A.G.U.S. szabálykönyvek (pdf)](https://drive.proton.me/urls/8J0AZNKRSW#ZL1wv98dPrCm)
+
 [Aranymetszés karakteralkotás (pdf)](https://kronikak.hu/wp-content/uploads/2023/02/Aranymetszes-karakteralkotas-v1-1.pdf)
 
 ## Játékos karakterek - versenyre
