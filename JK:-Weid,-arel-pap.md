@@ -10,7 +10,22 @@
 blabla
 
 ## Értékek
-...
+
+```
+Hm/szint: 9     (TÉ: min +4)
+Fp/szint: 8
+Kp/szint: 10
+
+KÉ:           ( 9 + )
+TÉ:           ( 18 + )
+VÉ:           (73 + )
+CÉ:           (17 + 5 )
+
+KP: 67          (6 + (7x10))
+
+Fp 74           (6 + (7x8) + 12)
+Ép 14
+```
 
 ### Tulajdonságok
 
@@ -55,7 +70,7 @@ Pszi - Mf
 
 ### Mágia, Pszi
 
-MP: 56\
+MP: 56
 Ψp: ???
 
 ### Felszerelés
