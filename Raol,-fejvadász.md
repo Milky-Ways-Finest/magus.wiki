@@ -27,7 +27,7 @@ Szépség 14\
 Akaraterő 15\
 Intelligencia 13\
 Asztrál 13\
-Érzékelés 15\
+Érzékelés 15
 
 ### Képzettségek
 
