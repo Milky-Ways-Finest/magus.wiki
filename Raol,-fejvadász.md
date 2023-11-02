@@ -19,15 +19,15 @@ The Last Samurai - A Way of Life, Hans Zimmer
 ### Tulajdonságok
 
 Erő 17\
-Ügyesség 20
-Gyorsaság 18
-Állóképesség 17
-Egészség 18
-Szépség 14
-Akaraterő 15
-Intelligencia 13
-Asztrál 13
-Érzékelés 15
+Ügyesség 20\
+Gyorsaság 18\
+Állóképesség 17\
+Egészség 18\
+Szépség 14\
+Akaraterő 15\
+Intelligencia 13\
+Asztrál 13\
+Érzékelés 15\
 
 ### Képzettségek
 
