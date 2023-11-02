@@ -31,9 +31,11 @@ Fp: 74          (6 + 4 + 8 + (7x8))
 
 ### Tulajdonságok
 
-Szoma: 3 (80) (átlag: 16)\
-Psziché: 3 (64) (átlag: 16)\
-Arany: 1 (200 arany)
+```
+Szoma: 3   (80) (átlag: 16)
+Psziché: 3 (64) (átlag: 16)
+Arany: 1   (200 arany)
+```
 
 ```
 Erő: 15
