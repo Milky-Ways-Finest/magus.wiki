@@ -37,22 +37,24 @@ Asztrál       13
 
 ### Képzettségek
 
-Ökölharc Af
-Birkózás Af
-Vakharc  Mf
+Ökölharc                     Af
+Birkózás                     Af
+Vakharc                      Mf
 Fegyverhasználat (Slan kard) Mf
 Fegyverhasználat (Slan tőr)  Mf
 Fegyverhasználat (tőr)       Af
-Fegyvertörés (Slan kard) Mf
-Hadvezetés Af
-Pszí Slan-út
-Etikett Af
-Lovaglás Mf
-Úszás Af
-Futás Af
-Szexuális kultúra Af
-Erv 5
-Közös 4
+Kétkezes harc                Mf
+Harcművészet                 Shien-shu
+Fegyvertörés (Slan kard)     Mf
+Hadvezetés                   Af
+Pszí                         Slan-út
+Etikett                      Af
+Lovaglás                     Mf
+Úszás                        Af
+Futás                        Af
+Szexuális kultúra            Af
+Erv                          Af 5
+Közös                        Af 4
 
 Mászás
 Esés
