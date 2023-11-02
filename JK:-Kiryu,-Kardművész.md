@@ -4,6 +4,7 @@
 **Faj**: Ember\
 **Jellem**: Élet\
 **Származás**: Tiadlan, Északi szövetség
+**Csillagjegy**: Egyszarvú
 
 ## Előtörténet
 
@@ -28,7 +29,7 @@ Erő           18\
 Gyorsaság     20\
 Állóképesség  14\
 Egészség      18\
-Szépség       18\
+Szépség       19\
 Akaraterő     13\
 Intelligencia 14\
 Asztrál       13\
@@ -57,10 +58,10 @@ Szexuális kultúra            Af\
 Erv                          Af 5\
 Közös                        Af 4
 
-Mászás\
-Esés\
-Ugrás \
-Kötéltánc
+Mászás     20%\
+Esés       51%\
+Ugrás      125%\
+Kötéltánc  30%
 
 ### Rutinok
 Bivaly
