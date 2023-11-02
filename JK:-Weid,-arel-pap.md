@@ -52,15 +52,17 @@ Asztrál: 11
 
 ```
 KP: 91                (6(alap) + (7x10) + 7(ügy) + 7(int) + 10(magányos mester))
- - 69
+ → 69 → 42 → 27 → 17 → 2 → 0
 
-1 fegyverhasználat - Af
-1 fegyverhasználat - Af
+1 fegyverhasználat (Hosszú kard) - Mf         (27 KP)
 1 fegyverhasználat (Hosszú íj) - Mf
+1 fegyverhasználat (tőr) - Af
+1 fegyverdobás (tőr) - Af                     (3 KP)
 Kocsmai verekedés - Af
 
-Esés - 37%                          (30+7(ügy))
-Rejtőzés (erdő): +27%               (20+7(ügy))
+Esés - 37%                           (30+7(ügy))
+Mászás - 52%                         (45+7(ügy))  (15KP)
+Rejtőzés (erdő): +27%                (20+7(ügy))
 Helyismeret (saját kultúrkör) - Mf
 
 Nyelvismeret (anyanyelv) - 5
@@ -75,13 +77,14 @@ Vallásismeret (Arel) - Mf
 Legendaismeret - Af
 Történelemismeret - Af
 Lélektan - Af
-Sebgyógyítás - Af
+Szakma (fafaragó) - Af      ( 2 KP)
+Sebgyógyítás - Mf           (15 KP)
 
 Herbalizmus - Af
 Időjóslás - Af
 Vadászat - Mf
 Erdőjárás - Mf
-Csapdaállítás - Af
+Csapdaállítás - Mf          (10 KP)
 Nyomolvasás/Eltűntetés - Af
 Solymászat (spec) - Mf
 
@@ -92,14 +95,20 @@ Pszi - Af  (Mf: 45/2 (Arel spec))  - 22 KP
 
 ...
 
+### Hátrányok
+
+1 hátrányt ide!
+
 ### Rutinok
 
 ...
 
 ### Mágia, Pszi
 
+```
 MP: 77          (7x11)  (80 arany: +2 Mp/szint)
-Ψp: ???
+Ψp: 33          (5 + 4x7)
+```
 
 ### Felszerelés
 
