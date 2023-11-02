@@ -3,7 +3,7 @@
 **Szint**: 7\
 **Faj**: Ember\
 **Jellem**: Élet\
-**Származás**: Tiadlan, Északi szövetség
+**Származás**: Tiadlan, Északi szövetség\
 **Csillagjegy**: Egyszarvú
 
 ## Előtörténet
