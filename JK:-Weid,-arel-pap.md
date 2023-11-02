@@ -34,7 +34,7 @@ Fp: 74          (6 + 4 + 8 + (7x8))
 ```
 Szoma: 3   (80) (átlag: 16)
 Psziché: 3 (64) (átlag: 16)
-Arany: 1   (200 arany)
+Arany: 1   (200 arany)   (-80: +2 MP/szint); Maradt: 20
 ```
 
 ```
@@ -118,3 +118,11 @@ Standard Kalandozó Csomag\
 Visszacsapó íj\
 Hosszú kard\
 Tőr
+
+### Kérdések
+
+1. **Hogyan bulikázik?** Ritkán iszik, de akkor nagyon és nem is bírja :)
+
+2. **Hogyan viszonyul a szerelem testi és lelki formáihoz?** Általában az erdőben mászkál, ha helyi törzsekkel, falvakkal, elfekkel, stb. találkozik, akkor szívesen ismerkedik közelebbről is. Nincsenek megkötések.
+
+3. **Hogyan közlekedik?** Tud lovagolni, de az erdőben általában gyalog.
