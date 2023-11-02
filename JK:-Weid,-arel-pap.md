@@ -1,9 +1,9 @@
 **Neve**: Weid atya\
 **Kaszt**: Arel pap\
 **Szint**: 7\
-**Faj**: Ember\
+**Faj**: Ember, erv\
 **Jellem**: Élet\
-**Származás**: Erigow, Északi szövetség (erv)
+**Származás**: Erigow, Északi szövetség
 
 ## Előtörténet
 
