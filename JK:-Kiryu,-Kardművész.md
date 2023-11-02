@@ -23,6 +23,33 @@ CÉ 10
 Fp 88\
 Ép 14
 
+Slan kard (fegyverhasználat, pusztítás, fegyvertörés Mf)\
+Tám 1 Sp 1k10+2(+1K6 túlütés esetén) TÉ 30 VÉ 22 KÉ 13 Túlütés küszöb 40
+
+Slan tőr  (fegyverhasználat Mf)\
+Tám 2 Sp 1k6+2 TÉ 24 VÉ 16 KÉ 14
+
+Kardművész vért (abbitacél)\
+SFÉ 6 MGT 0
+
+Erő kesztyűje\
+TÉ +4 Sp +4
+
+Shien-shu (erőbónusszal)\
+KÉ 57 TÉ 151 VÉ 154 Sp 1k10+4(+1K6 túlütés esetén) Túlütés küszöb 40 / 1k6+4
+
+Ugrás VÉ\
++25 VÉ
+
+Shien-shu + Ugrás + Erő kesztyűje\
+KÉ 57 TÉ 155 VÉ 179 Sp 1k10+8(+1K6 túlütés esetén) Túlütés küszöb 40  / 1k6+8
+
+Chi-harc\
+Tám. 4 Idő 2 TÉ/VÉ +25 KÉ +8 Sp +7
+
+Chi-harc + Shien-shu + Ugrás + Erő kesztyűje\
+KÉ 65 TÉ 180 VÉ 204 Sp 1k10+15(+1K6 túlütés esetén) Túlütés küszöb 40
+
 ### Tulajdonságok
 Erő           18\
 Ügyesség      20\
