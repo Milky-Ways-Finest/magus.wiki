@@ -14,11 +14,11 @@ Háttérzene: [The Last Samurai - A Way of Life, Hans Zimmer](https://www.youtub
 - Hm/szint  11
   Fp/szint   
   Kp/szint  
-- KÉ 10 10+8+17+5mf+6fegyver 56
-  TÉ 20 7+10+8+30hm+10mf+14fegyver  99
-  VÉ 75 10+8+30hm+10mf+16fegyver  149
-  CÉ 0  
-  hm 77  
+- KÉ 10 10+8+17+5mf+6fegyver 56\
+  TÉ 20 7+10+8+30hm+10mf+14fegyver  99\
+  VÉ 75 10+8+30hm+10mf+16fegyver  149\
+  CÉ 0  \
+  hm 77 \
 - Fp  7+12+77 --> 96
   Ép  14
 ...
