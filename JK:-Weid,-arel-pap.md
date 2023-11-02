@@ -7,7 +7,7 @@
 
 ## Előtörténet
 
-blabla
+Sólyomcsőr irányzat
 
 ## Értékek
 
@@ -49,15 +49,35 @@ Asztrál: 11
 
 ```
 1 fegyverhasználat - Af
-Kultúra (saját kultúrkör) - Mf
+1 fegyverhasználat - Af
+1 fegyverhasználat (Hosszú íj) - Mf
+Kocsmai verekedés - Af
+
+Esés - 30%
+
 Helyismeret (saját kultúrkör) - 60%
-1 nyelvismeret () - Af 5
+Nyelvismeret (anyanyelv) - 5
+Nyelvismeret (közös nyelv) - 4
 Írás/olvasás - Af
+Kultúra (saját kultúrkör) - Mf
+Szexuális kultúra - Af
 Erkölcs - Mf
+
 Vallásismeret (Arel) - Mf
+Legendaismeret - Af
 Történelemismeret - Af
 Lélektan - Af
-Pszi - Mf
+Sebgyógyítás - Af
+
+Herbalizmus - Af
+Időjóslás - Af
+Vadászat - Mf
+Erdőjárás - Mf
+Csapdaállítás - Af
+Nyomolvasás/Eltűntetés - Af
+Solymászat (spec) - Mf
+
+Pszi - Af  (Mf: fele KP)
 ```
 
 ### Előnyök
