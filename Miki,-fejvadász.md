@@ -7,7 +7,7 @@
 
 ## Előtörténet
 
-blabla
+blabla jeje
 
 ## Értékek
 
