@@ -73,15 +73,15 @@ KP: 91                (6(alap) + (7x10) + 7(ügy) + 7(int) + 10(magányos mester
 1 fegyverdobás (tőr) - Af                     (3 KP)
 Kocsmai verekedés - Af
 
-Esés - 37%                           (30+7(ügy))
-Mászás - 52%                         (45+7(ügy))  (15KP)
-Rejtőzés (erdő): +27%                (20+7(ügy))
+Esés - 37%                       (30+7(ügy))
+Mászás - 52%                     (45+7(ügy))  (15KP)
+Rejtőzés (erdő): +27%            (20+7(ügy))
 Helyismeret (saját kultúrkör) - Mf
 
 Nyelvismeret (anyanyelv) - 5
 Nyelvismeret (közös nyelv) - 4
 Írás/olvasás - Af
-Kultúra (Erigow??) - Af             (Sorsszerű találkozás)
+Kultúra (Erigow??) - Af           (Sorsszerű találkozás)
 Kultúra (saját kultúrkör) - Mf
 Szexuális kultúra - Af
 Erkölcs - Mf
@@ -90,18 +90,18 @@ Vallásismeret (Arel) - Mf
 Legendaismeret - Af
 Történelemismeret - Af
 Lélektan - Af
-Szakma (fafaragó) - Af      ( 2 KP)
-Sebgyógyítás - Mf           (15 KP)
+Szakma (fafaragó) - Af            ( 2 KP)
+Sebgyógyítás - Mf                 (15 KP)
 
 Herbalizmus - Af
 Időjóslás - Af
 Vadászat - Mf
 Erdőjárás - Mf
-Csapdaállítás - Mf          (10 KP)
+Csapdaállítás - Mf                 (10 KP)
 Nyomolvasás/Eltűntetés - Af
 Solymászat (spec) - Mf
 
-Pszi - Af  (Mf: 45/2 (Arel spec))   (22 KP)
+Pszi - Af  (Mf: 45/2 (Arel spec))  (22 KP)
 ```
 
 ### Előnyök
