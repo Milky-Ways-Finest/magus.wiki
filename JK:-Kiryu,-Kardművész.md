@@ -7,7 +7,7 @@
 
 ## Előtörténet
 
-Nemesi származás, hatodik gyermek, negyedik fiú. Magányos Shien-shu mestert fizetett az apja
+Nemesi származás, hatodik gyermek, negyedik fiú. Magányos Shien-shu mestert fizetett az apja. Szerelem miatt lett kalandozó.
 
 ## Értékek
 Hm/szint 10
@@ -18,6 +18,9 @@ KÉ 30
 TÉ 97
 VÉ 116
 CÉ 10
+
+Fp 88
+Ép 14
 
 ### Tulajdonságok
 Erő           18
@@ -33,7 +36,28 @@ Asztrál       13
 
 
 ### Képzettségek
-...
+
+Ökölharc Af
+Birkózás Af
+Vakharc  Mf
+Fegyverhasználat (Slan kard) Mf
+Fegyverhasználat (Slan tőr)  Mf
+Fegyverhasználat (tőr)       Af
+Fegyvertörés (Slan kard) Mf
+Hadvezetés Af
+Pszí Slan-út
+Etikett Af
+Lovaglás Mf
+Úszás Af
+Futás Af
+Szexuális kultúra Af
+Erv 5
+Közös 4
+
+Mászás
+Esés
+Ugrás 
+Kötéltánc
 
 ### Rutinok
 Bivaly
