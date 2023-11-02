@@ -33,15 +33,15 @@ Asztrál: 11
 ### Képzettségek
 
 ```
-1 fegyverhasználat - Af\
-Kultúra (saját kultúrkör) - Mf\
-Helyismeret (saját kultúrkör) - 60%\
-1 nyelvismeret () - Af 5\
-Írás/olvasás - Af\
-Erkölcs - Mf\
-Vallásismeret (Arel) - Mf\
-Történelemismeret - Af\
-Lélektan - Af\
+1 fegyverhasználat - Af
+Kultúra (saját kultúrkör) - Mf
+Helyismeret (saját kultúrkör) - 60%
+1 nyelvismeret () - Af 5
+Írás/olvasás - Af
+Erkölcs - Mf
+Vallásismeret (Arel) - Mf
+Történelemismeret - Af
+Lélektan - Af
 Pszi - Mf
 ```
 
