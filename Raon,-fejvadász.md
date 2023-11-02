@@ -1,4 +1,4 @@
-**Neve**: Raol Radril\
+**Neve**: Raon Radril\
 **Kaszt**: Fejvadász\
 **Szint**: 7\
 **Faj**: ember\
