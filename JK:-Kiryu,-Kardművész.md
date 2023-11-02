@@ -56,7 +56,8 @@ Lovaglás                     Mf\
 Futás                        Af\
 Szexuális kultúra            Af\
 Erv                          Af 5\
-Közös                        Af 4
+Közös                        Af 4\
+Írás/olvasás                 Af
 
 Mászás     20%\
 Esés       51%\
