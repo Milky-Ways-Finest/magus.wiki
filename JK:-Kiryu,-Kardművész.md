@@ -80,7 +80,7 @@ tőr\
 ló, könnyű harci\
 harci nyereg\
 patkó\
-Standard Kalandozó Csomag\
+Standard Kalandozó Csomag
 
 Abbitacél Kardművész vért\
 Erő kesztyűje
