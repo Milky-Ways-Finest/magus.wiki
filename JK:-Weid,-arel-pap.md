@@ -119,7 +119,7 @@ Pszi - Af  (Mf: 45/2 (Arel spec))  - 22 KP
 ### Mágia, Pszi
 
 ```
-MP: 77          (7x11)  (80 arany: +2 Mp/szint)
+MP: 63          (7x9)
 Ψp: 33          (5 + 4x7)
 ```
 
