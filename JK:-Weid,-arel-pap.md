@@ -1,4 +1,4 @@
-**Neve**: Weid atya\
+**Neve**: Weid\
 **Kaszt**: Arel pap\
 **Szint**: 7\
 **Faj**: Ember, erv\
