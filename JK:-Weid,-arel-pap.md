@@ -29,8 +29,9 @@ Fp: 74          (6 + 4 + 8 + (7x8))
 
 ### Tulajdonságok
 
-Szoma: 3 (80)(16)\
-Psziché: 3 (64)(16)
+Szoma: 3 (80) (átlag: 16)\
+Psziché: 3 (64) (átlag: 16)\
+Arany: 1 (200 arany)
 
 ```
 Erő: 15
@@ -90,7 +91,7 @@ Pszi - Af  (Mf: fele KP)
 
 ### Mágia, Pszi
 
-MP: 56
+MP: 77          (7x11)  (80 arany: +2 Mp/szint)
 Ψp: ???
 
 ### Felszerelés
