@@ -11,7 +11,16 @@ Erv-dwoon származású, vidéki, Eren-ből\
 Háttérzene: [The Last Samurai - A Way of Life, Hans Zimmer](https://www.youtube.com/watch?v=Y1MrZUmMpZM)
 
 ## Értékek
-
+- Hm/szint  11
+  Fp/szint   
+  Kp/szint  
+- KÉ 10 10+8+17+mf+fegyver
+  TÉ 20 7+10+8+30hm+mf+fegyver  
+  VÉ 75 10+8+30hm+mf+fegyver  
+  CÉ 0  
+  hm 77  
+- Fp  7+12+77 --> 96
+  Ép  14
 ...
 
 ### Tulajdonságok
