@@ -7,6 +7,10 @@
 
 ## Előtörténet
 
+Nincstelen utcagyerek volt egy erdő melletti faluban Erigowban. Egy nap egy Arel pap és kísérete haladt át. Weidet teljesen lenyűgözték a vad és pompás társaság tagjai. Mikor azok az erdőbe távoztak, ő utánuk osonkodott (_Sorsszerű találkozás_). Napokig követte őket, végül egy kisebb csetepatéban a helyi ork törzzsel őt is kiszagolták és a papnak kellett megmentenie. Szárnyai alá vette és Arel kegyelmébe ajánlotta (_Magányos mester: +10 KP_).
+
+Tíz éven keresztül hajkurásztak egy ork totemet, ami megboríthatta volna a terület erőegyensúlyát. A végső harcban Weid mestere életét vesztette, de a veszélyt sikerült elhárítani.
+
 Sólyomcsőr irányzat (Szférák: Élet, Természet)
 
 ## Értékek
@@ -20,8 +24,6 @@ KÉ: 30          ( 9 + 7 +7 )     +  7
 TÉ: 65          ( 18 + 5 + 7 +7) + 28
 VÉ: 105         (73 + 7 + 7)     + 18
 CÉ: 32          (17 + 5 )        + 10
-
-KP: 67          (6 + (7x10))
 
 Fp: 74          (6 + 4 + 8 + (7x8))
 Ép: 13          (6 + 7)
@@ -49,17 +51,22 @@ Asztrál: 11
 ### Képzettségek
 
 ```
+KP: 91                (6(alap) + (7x10) + 7(ügy) + 7(int) + 10(magányos mester))
+ - 69
+
 1 fegyverhasználat - Af
 1 fegyverhasználat - Af
 1 fegyverhasználat (Hosszú íj) - Mf
 Kocsmai verekedés - Af
 
-Esés - 30%
+Esés - 37%                          (30+7(ügy))
+Rejtőzés (erdő): +27%               (20+7(ügy))
+Helyismeret (saját kultúrkör) - Mf
 
-Helyismeret (saját kultúrkör) - 60%
 Nyelvismeret (anyanyelv) - 5
 Nyelvismeret (közös nyelv) - 4
 Írás/olvasás - Af
+Kultúra (Erigow??) - Af             (Sorsszerű találkozás)
 Kultúra (saját kultúrkör) - Mf
 Szexuális kultúra - Af
 Erkölcs - Mf
@@ -78,7 +85,7 @@ Csapdaállítás - Af
 Nyomolvasás/Eltűntetés - Af
 Solymászat (spec) - Mf
 
-Pszi - Af  (Mf: fele KP)
+Pszi - Af  (Mf: 45/2 (Arel spec))  - 22 KP
 ```
 
 ### Előnyök
@@ -96,4 +103,7 @@ MP: 77          (7x11)  (80 arany: +2 Mp/szint)
 
 ### Felszerelés
 
-...
+Standard Kalandozó Csomag\
+Visszacsapó íj\
+Hosszú kard\
+Tőr
