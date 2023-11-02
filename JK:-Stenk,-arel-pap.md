@@ -18,6 +18,19 @@ blabla
 ### Képzettségek
 ...
 
+### Előnyök
+
+...
+
+### Rutinok
+
+...
+
 ### Mágia, Pszi
+
 MP: 56\
 Ψp: ???
+
+### Felszerelés
+
+...
