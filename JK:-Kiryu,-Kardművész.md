@@ -64,6 +64,9 @@ Esés       51%\
 Ugrás      125%\
 Kötéltánc  30%
 
+### Előnyök
+Veszélyérzék
+
 ### Rutinok
 Bivaly
 
