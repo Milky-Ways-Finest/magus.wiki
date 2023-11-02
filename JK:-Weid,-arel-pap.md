@@ -3,7 +3,7 @@
 **Szint**: 7\
 **Faj**: Ember\
 **Jellem**: Élet\
-**Származás**: Erigow, Északi szövetség
+**Származás**: Erigow, Északi szövetség (erv)
 
 ## Előtörténet
 
