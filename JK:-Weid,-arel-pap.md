@@ -101,7 +101,7 @@ Csapdaállítás - Mf          (10 KP)
 Nyomolvasás/Eltűntetés - Af
 Solymászat (spec) - Mf
 
-Pszi - Af  (Mf: 45/2 (Arel spec))  - 22 KP
+Pszi - Af  (Mf: 45/2 (Arel spec))   (22 KP)
 ```
 
 ### Előnyök
