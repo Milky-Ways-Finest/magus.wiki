@@ -84,7 +84,8 @@ Futás                        Af\
 Szexuális kultúra            Af\
 Erv                          Af 5\
 Közös                        Af 4\
-Írás/olvasás                 Af
+Írás/olvasás                 Af\
+Kúltúra (Tiadlan)            Af
 
 Mászás     20%\
 Esés       51%\
