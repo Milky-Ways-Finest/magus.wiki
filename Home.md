@@ -10,6 +10,6 @@ Cuccaink M.A.G.U.S. szerepjátékhoz.
 
 [Stenk, Arel pap](./JK:-Stenk,-arel-pap)
 
-[Miki, fejvadász](./Miki,-fejvad%C3%A1sz)
+[Raon, fejvadász](./JK:-Raon,-fejvad%C3%A1sz)
 
 [Kiryu, kardművész](./JK:-Kiryu,-slan)
