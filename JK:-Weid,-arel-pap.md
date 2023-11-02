@@ -14,16 +14,19 @@ blabla
 
 ### Tulajdonságok
 
-Erő: \
-Ügyesség: \
-Gyorsaság: \
-Állóképesség: \
-Egészség: \
+Szoma: 3 (80)(16)
+Psziché: 3 (64)(16)
+
+Erő: 15\
+Ügyesség: 17\
+Gyorsaság: 17\
+Állóképesség: 14\
+Egészség: 17\
 Szépség: 15\
-Akaraterő: \
-Intelligencia: \
-Asztrál: \
-Érzékelés: 
+Akaraterő: 18\
+Intelligencia: 17\
+Asztrál: 11\
+Érzékelés: 18
 
 ### Képzettségek
 
