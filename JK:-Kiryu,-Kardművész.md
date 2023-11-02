@@ -12,15 +12,15 @@ Nemesi származás, hatodik gyermek, negyedik fiú. Magányos Shien-shu mestert 
 ## Értékek
 Hm/szint 10\
 Fp/szint 12\
-Kp/szint 10\
+Kp/szint 10
 
 KÉ 30\
 TÉ 97\
 VÉ 116\
-CÉ 10\
+CÉ 10
 
 Fp 88\
-Ép 14\
+Ép 14
 
 ### Tulajdonságok
 Erő           18\
@@ -32,7 +32,7 @@ Szépség       18\
 Akaraterő     13\
 Intelligencia 14\
 Asztrál       13\
-Érzékelés      9\
+Érzékelés      9
 
 
 ### Képzettségek
@@ -41,6 +41,7 @@ Asztrál       13\
 Birkózás                     Af\
 Vakharc                      Mf\
 Fegyverhasználat (Slan kard) Mf\
+Pusztítás (Slan kard)        Mf\
 Fegyverhasználat (Slan tőr)  Mf\
 Fegyverhasználat (tőr)       Af\
 Kétkezes harc                Mf\
@@ -54,12 +55,12 @@ Lovaglás                     Mf\
 Futás                        Af\
 Szexuális kultúra            Af\
 Erv                          Af 5\
-Közös                        Af 4\
+Közös                        Af 4
 
 Mászás\
 Esés\
 Ugrás \
-Kötéltánc\
+Kötéltánc
 
 ### Rutinok
 Bivaly
