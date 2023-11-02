@@ -71,13 +71,13 @@ Bivaly
 Ψp: 40
 
 ### Felszerelés
-Slan kard
-Slan tőr
-tőr 3db
-ló, könnyű harci
-harci nyereg
-patkó
-Standard Kalandozó Csomag
+Slan kard\
+Slan tőr\
+tőr\
+ló, könnyű harci\
+harci nyereg\
+patkó\
+Standard Kalandozó Csomag\
 
-Abbitacél Kardművész vért
+Abbitacél Kardművész vért\
 Erő kesztyűje
