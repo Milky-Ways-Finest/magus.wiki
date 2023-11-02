@@ -12,4 +12,4 @@ Cuccaink M.A.G.U.S. szerepjátékhoz.
 
 [Raon, fejvadász](./JK:-Raon,-fejvad%C3%A1sz)
 
-[Kiryu, kardművész](./JK:-Kiryu,-slan)
+[Kiryu, kardművész](./JK:-Kiryu,-Kardm%C5%B1v%C3%A9sz)
