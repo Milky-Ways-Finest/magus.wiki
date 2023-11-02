@@ -29,6 +29,17 @@ Fp: 74          (6 + 4 + 8 + (7x8))
 Ép: 13          (6 + 7)
 ```
 
+### Harcértékek
+#### Hosszú kard
+KÉ:41  TÉ:89  VÉ:131
+
+#### Visszacsapó íj
+KÉ:38 CÉ:57
+
+#### Tőr
+KÉ:40 TÉ:73 VÉ:107
+
+
 ### Tulajdonságok
 
 ```
