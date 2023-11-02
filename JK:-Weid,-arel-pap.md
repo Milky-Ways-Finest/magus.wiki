@@ -7,7 +7,7 @@
 
 ## Előtörténet
 
-Sólyomcsőr irányzat
+Sólyomcsőr irányzat (Szférák: Élet, Természet)
 
 ## Értékek
 
