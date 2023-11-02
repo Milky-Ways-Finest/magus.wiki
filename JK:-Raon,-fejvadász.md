@@ -45,3 +45,11 @@ Asztrál 13\
 ### Felszerelés
 
 ...
+
+### Kérdések
+
+1. **Hogyan bulikázik?**   xxx választ ide xxx
+
+2. **Hogyan viszonyul a szerelem testi és lelki formáihoz?**    xxx választ ide xxx
+
+3. **Hogyan közlekedik?**    xxx választ ide xxx
