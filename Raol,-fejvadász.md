@@ -7,7 +7,7 @@
 
 ## Előtörténet
 Fehér Tigris fejvadászklán
-erv-dwoon származású, vidéki, Eren-ből
+erv-dwoon származású, vidéki, Eren-ből\
 háttérzene: https://www.youtube.com/watch?v=Y1MrZUmMpZM
 
 The Last Samurai - A Way of Life, Hans Zimmer
