@@ -13,32 +13,21 @@ Tíz éven keresztül hajkurásztak egy ork totemet, ami megboríthatta volna a 
 
 Sólyomcsőr irányzat (Szférák: Élet, Természet)
 
-## Értékek
-
-```
-Hm/szint: 10    (9+1(40 arany))    - sum: 70  (TÉ: min +4/szint)
-Fp/szint: 8
-Kp/szint: 10
-
-KÉ: 30          ( 9 + 7 +7 )     +  7
-TÉ: 65          ( 18 + 5 + 7 +7) + 28
-VÉ: 105         (73 + 7 + 7)     + 18
-CÉ: 39          (17 + 5 )        + 10 + 7 (40 arany)
-
-Ép: 13          (6 + 7)
-Fp: 74          (6 + 4 + 8 + (7x8))
-```
-
 ### Harcértékek
 #### Hosszú kard
-KÉ:41  TÉ:89  VÉ:131  SP:k10
+```
+KÉ:41   TÉ:89   VÉ:131   SP:k10
+```
 
 #### Visszacsapó íj
-KÉ:38 CÉ:57. SP:k10
+```
+KÉ:38   CÉ:57   SP:k10
+```
 
 #### Tőr
-KÉ:40 TÉ:73 VÉ:107
-
+```
+KÉ:40   TÉ:73   VÉ:107   SP:k6
+```
 
 ### Tulajdonságok
 
@@ -60,6 +49,24 @@ Intelligencia: 17
 Asztrál: 11
 Érzékelés: 18
 ```
+
+
+## Alapértékek
+
+```
+Hm/szint: 10    (9+1(40 arany))    - sum: 70  (TÉ: min +4/szint)
+Fp/szint: 8
+Kp/szint: 10
+
+KÉ: 30          ( 9 + 7 +7 )     +  7
+TÉ: 65          ( 18 + 5 + 7 +7) + 28
+VÉ: 105         (73 + 7 + 7)     + 18
+CÉ: 39          (17 + 5 )        + 10 + 7 (40 arany)
+
+Ép: 13          (6 + 7)
+Fp: 74          (6 + 4 + 8 + (7x8))
+```
+
 
 ### Képzettségek
 
@@ -124,7 +131,9 @@ MP max: 63          (7x9)
 
 MP akt: 63,
 Ψp akt: 20,
+```
 
+```
 AME: 44         (1(Aszt) + 33(st) + 10(din))
 MME: 44         (8(Ake)  + 33(st) +  3(din))
 ```
