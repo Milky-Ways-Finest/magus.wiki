@@ -103,12 +103,15 @@ MME: 36           (5(Ake)  + 25(st) + 6(din))
 
 ### Felszerelés
 
-...
+Standard Kalandozó Csomag\
+Kard ⭕?\
+Dobótőrök ⭕?\
+⭕Beírni a többit
 
 ### Kérdések
 
-1. **Hogyan bulikázik?**   ⭕választ ide
+1. **Hogyan bulikázik?** Nem nagyon, szigorú princípiumok szerint él.
 
 2. **Hogyan viszonyul a szerelem testi és lelki formáihoz?**  ⭕választ ide
 
-3. **Hogyan közlekedik?**   ⭕választ ide
+3. **Hogyan közlekedik?**  Lovon.
