@@ -16,6 +16,20 @@ Háttérzene: [The Last Samurai - A Way of Life, Hans Zimmer](https://www.youtub
 Kard(?)    - KÉ:56   TÉ:99   VÉ:149   SP:k??
 ```
 
+### Tulajdonságok
+
+```
+Erő: 17
+Ügyesség: 20
+Gyorsaság: 18
+Állóképesség: 17
+Egészség: 18
+Szépség: 14
+Akaraterő: 15
+Intelligencia: 13
+Asztrál: 13
+Érzékelés: 15
+```
 
 ## Alapértékek
 ```
@@ -31,22 +45,6 @@ CÉ: 0
 Ép: 14    (6+8)
 Fp: 96    (7+12+77)
 
-```
-
-
-### Tulajdonságok
-
-```
-Erő: 17
-Ügyesség: 20
-Gyorsaság: 18
-Állóképesség: 17
-Egészség: 18
-Szépség: 14
-Akaraterő: 15
-Intelligencia: 13
-Asztrál: 13
-Érzékelés: 15
 ```
 
 ### Képzettségek
