@@ -37,8 +37,8 @@ Hm/szint: 11               - sum: 77
 Fp/szint: ⭕??
 Kp/szint: ⭕??
 
-KÉ: 45      (10 + 10+8+17)       (+fegyver:6,  +Mf:5)
-TÉ: 75      (20 + 7+10+8 +30Hm)  (+fegyver:14, +Mf:10)
+KÉ: 45      (10 + 10+8   +17Hm)  (+fegyver: 6, +Mf: 5)
+TÉ: 75      (20 + 10+8+7 +30Hm)  (+fegyver:14, +Mf:10)
 VÉ: 123     (75 + 10+8   +30Hm)  (+fegyver:16, +Mf:10)
 CÉ: 0
 
