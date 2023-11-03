@@ -55,12 +55,25 @@ Fp: 96    (7+12+77)
 
 ...
 
+### Hátrányok
+
+...
+
 ### Rutinok
 
 ...
 
 ### Mágia, Pszi
-Ψp: ???
+
+```
+Ψp max: ⭕??
+Ψp akt: ⭕??,
+```
+
+```
+AME: ⭕??         (3(Aszt) + ⭕??(st) + ⭕??(din))
+MME: ⭕??         (5(Ake)  + ⭕??(st) + ⭕??(din))
+```
 
 ### Felszerelés
 
@@ -68,8 +81,8 @@ Fp: 96    (7+12+77)
 
 ### Kérdések
 
-1. **Hogyan bulikázik?**   xxx választ ide xxx
+1. **Hogyan bulikázik?**   ⭕választ ide
 
-2. **Hogyan viszonyul a szerelem testi és lelki formáihoz?**    xxx választ ide xxx
+2. **Hogyan viszonyul a szerelem testi és lelki formáihoz?**  ⭕választ ide
 
-3. **Hogyan közlekedik?**    xxx választ ide xxx
+3. **Hogyan közlekedik?**   ⭕választ ide
