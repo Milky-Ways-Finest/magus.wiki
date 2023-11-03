@@ -101,7 +101,7 @@ Csapdaállítás - Mf                 (10 KP)
 Nyomolvasás/Eltűntetés - Af
 Solymászat (spec) - Mf
 
-Pszi - Mf  (Mf költség: 45/2 (Arel spec))  (23 KP, 1. szinten felvéve (23 KP-ból kijött))
+Pszi - Mf  (Mf költség: 45/2 (Arel spec))  (23 KP, 1. szinten felvéve (23 KP-ból (KP alap + KP/Szint + Int 10 feletti) kijött))
 ```
 
 ### Előnyök
