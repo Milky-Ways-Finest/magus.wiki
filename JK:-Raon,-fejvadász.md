@@ -10,31 +10,44 @@ Fehér Tigris fejvadászklán\
 Erv-dwoon származású, vidéki, Eren-ből\
 Háttérzene: [The Last Samurai - A Way of Life, Hans Zimmer](https://www.youtube.com/watch?v=Y1MrZUmMpZM)
 
-## Értékek
-- Hm/szint  11
-  Fp/szint   
-  Kp/szint  
-- KÉ 10 10+8+17+5mf+6fegyver 56\
-  TÉ 20 7+10+8+30hm+10mf+14fegyver  99\
-  VÉ 75 10+8+30hm+10mf+16fegyver  149\
-  CÉ 0  \
-  hm 77 \
-- Fp  7+12+77 --> 96
-  Ép  14
-...
+### Harcértékek
+
+```
+Kard(?)    - KÉ:56   TÉ:99   VÉ:149   SP:k??
+```
+
+
+## Alapértékek
+```
+Hm/szint: 11               - sum: 77
+Fp/szint: ⭕??
+Kp/szint: ⭕??
+
+KÉ: 45      (10 + 10+8+17)       (+fegyver:6,  +Mf:5)
+TÉ: 75      (20 + 7+10+8 +30Hm)  (+fegyver:14, +Mf:10)
+VÉ: 123     (75 + 10+8   +30Hm)  (+fegyver:16, +Mf:10)
+CÉ: 0
+
+Ép: 14    (6+8)
+Fp: 96    (7+12+77)
+
+```
+
 
 ### Tulajdonságok
 
-Erő 17\
-Ügyesség 20\
-Gyorsaság 18\
-Állóképesség 17\
-Egészség 18\
-Szépség 14\
-Akaraterő 15\
-Intelligencia 13\
-Asztrál 13\
-Érzékelés 15
+```
+Erő: 17
+Ügyesség: 20
+Gyorsaság: 18
+Állóképesség: 17
+Egészség: 18
+Szépség: 14
+Akaraterő: 15
+Intelligencia: 13
+Asztrál: 13
+Érzékelés: 15
+```
 
 ### Képzettségek
 
