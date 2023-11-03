@@ -51,6 +51,29 @@ Fp: 96    (7+12+77)
 
 ```
 KP: 51                (3(alap) + (7x5) + 10(ügy) + 3(int))
+
+1 fegyverismeret - Mf (kard)    (27 Kp)
+8 fegyverismeret - Af
+3 fegyver dobása - Af
+Ökölharc - Mf
+Vakharc - Mf
+
+Úszás - Af
+Csapdaállítás - Af
+Futás - Af
+Hátbaszúrás - Af
+Kötelékből szabadulás - Af
+Nyomolvasás/Eltűntetés - Af
+Álcázás/Álruha - Mf
+
+Mászás 30% + 
+Esés:  15% + 
+Ugrás: 15% +
+Lopózás: 20% + 
+Rejtőzködés: 25% +
+Csapdafelfedezés: 10% +
+
+Pszi - Mf (5.szinttől)
 ```
 
 ### Előnyök
