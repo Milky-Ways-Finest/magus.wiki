@@ -122,16 +122,16 @@ Pszi - Mf  (Mf költség: 45/2 (Arel spec))     (23 KP, 1. szinten felvéve (23 
 ### Mágia, Pszi
 
 ```
-MP max: 63          (7x9)
-Ψp max: 33      (5 + 4x7)
+MP max: 63      (7x9)
+Ψp max: 40      (5 + 7(int) + (4x7))
 
 MP akt: 63,
 Ψp akt: 20,
 ```
 
 ```
-AME: 44         (1(Aszt) + 33(st) + 10(din))
-MME: 44         (8(Ake)  + 33(st) +  3(din))
+AME: 50         (1(Aszt) + 40(st) + 9(din))
+MME: 50         (8(Ake)  + 40(st) + 2(din))
 ```
 
 ### Felszerelés
