@@ -79,15 +79,15 @@ Pszi - Mf (5.szinttől)
 
 ### Előnyök
 
-...
+⭕Választani az Aranymetszés doksiból.
 
 ### Hátrányok
 
-...
+⭕Választani az Aranymetszés doksiból.
 
 ### Rutinok
 
-...
+⭕Választani az Aranymetszés doksiból.
 
 ### Mágia, Pszi
 
