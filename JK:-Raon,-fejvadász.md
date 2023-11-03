@@ -67,12 +67,12 @@ Kötelékből szabadulás - Af
 Nyomolvasás/Eltűntetés - Af
 Álcázás/Álruha - Mf
 
-Mászás 30% + 
-Esés:  15% + 
-Ugrás: 15% +
-Lopózás: 20% + 
-Rejtőzködés: 25% +
-Csapdafelfedezés: 10% +
+Mászás 40%            (30 +10) 
+Esés:  25%            (15 +10)
+Ugrás: 25%            (15 +10)
+Lopózás: 30%          (20 +10)
+Rejtőzködés: 35%      (25 +10)
+Csapdafelfedezés: 20% (10 +10)
 
 Pszi - Mf (5.szinttől)
 ```
