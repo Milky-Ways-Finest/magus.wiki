@@ -52,6 +52,7 @@ Fp: 96    (7+7+5+(7x11))
 ```
 🔵KP: 51                (3(alap) + (7x5) + 10(ügy) + 3(int))
  → 24 ⭕elkölteni még 24-et⭕ → xx
+ → ⭕100 aranyat még elkölteni
 
 1 fegyverismeret (kard) - Mf                  🔵(27 Kp)
 8 fegyverismeret - Af
