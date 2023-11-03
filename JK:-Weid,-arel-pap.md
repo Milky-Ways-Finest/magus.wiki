@@ -70,7 +70,7 @@ KP: 91                (6(alap) + (7x10) + 7(ügy) + 7(int) + 10(magányos mester
 1 fegyverhasználat (Hosszú kard) - Mf         (27 KP)
 1 fegyverhasználat (Hosszú íj) - Mf
 1 fegyverhasználat (tőr) - Af
-1 fegyverdobás (tőr) - Af                     (3 KP)
+1 fegyverdobás (tőr) - Af                     ( 3 KP)
 Kocsmai verekedés - Af
 
 Esés - 37%                       (30+7(ügy))
