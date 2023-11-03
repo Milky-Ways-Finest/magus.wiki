@@ -43,9 +43,9 @@ KÉ:40 TÉ:73 VÉ:107
 ### Tulajdonságok
 
 ```
-Szoma: 3   (80) (átlag: 16)
-Psziché: 3 (64) (átlag: 16)
-Arany: 1   (100 arany)   (-40: +1 HM/szint); Maradt: 60
+Szoma:   3   (80) (átlag: 16)
+Psziché: 3   (64) (átlag: 16)
+Arany:   1   (100 arany)   (-40: +1 HM/szint); Maradt: 60
 ```
 
 ```
