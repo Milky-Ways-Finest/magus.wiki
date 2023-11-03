@@ -67,17 +67,17 @@ Fp: 74          (6 + 4 + 8 + (7x8))
 ### Képzettségek
 
 ```
-KP: 91                (6(alap) + (7x10) + 7(ügy) + 7(int) + 10(magányos mester))
+🔵KP: 91                (6(alap) + (7x10) + 7(ügy) + 7(int) + 10(magányos mester))
  → 68 → 41 → 27 → 25 → 10 → 0
 
-1 fegyverhasználat (Hosszú kard) - Mf         (27 KP)
+1 fegyverhasználat (Hosszú kard) - Mf         🔵(27 KP)
 1 fegyverhasználat (Hosszú íj) - Mf
 1 fegyverhasználat (tőr) - Af
-1 fegyverdobás (tőr) - Af                     ( 3 KP)
+1 fegyverdobás (tőr) - Af                     🔵( 3 KP)
 Kocsmai verekedés - Af
 
 Esés - 37%                       (30+7(ügy))
-Mászás - 49%                     (45+7(ügy))  (14 KP)
+Mászás - 49%                     (45+7(ügy))  🔵(14 KP)
 Rejtőzés (erdő): +27%            (20+7(ügy))
 Helyismeret (saját kultúrkör) - Mf
 
@@ -93,18 +93,18 @@ Vallásismeret (Arel) - Mf
 Legendaismeret - Af
 Történelemismeret - Af
 Lélektan - Af
-Szakma (fafaragó) - Af                        ( 2 KP)
-Sebgyógyítás - Mf                             (15 KP)
+Szakma (fafaragó) - Af                        🔵( 2 KP)
+Sebgyógyítás - Mf                             🔵(15 KP)
 
 Herbalizmus - Af
 Időjóslás - Af
 Vadászat - Mf
 Erdőjárás - Mf
-Csapdaállítás - Mf                            (10 KP)
+Csapdaállítás - Mf                            🔵(10 KP)
 Nyomolvasás/Eltűntetés - Af
 Solymászat (spec) - Mf
 
-Pszi - Mf  (Mf költség: 45/2 (Arel spec))     (23 KP, 1. szinten felvéve (23 KP-ból (KP alap + KP/Szint + Int 10 feletti) kijött))
+Pszi - Mf  (Mf költség: 45/2 (Arel spec))     🔵(23 KP, 1. szinten felvéve (23 KP-ból (KP alap + KP/Szint + Int 10 feletti) kijött))
 ```
 
 ### Előnyök
