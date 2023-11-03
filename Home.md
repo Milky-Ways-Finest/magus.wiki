@@ -8,8 +8,8 @@ Cuccaink M.A.G.U.S. szerepjátékhoz.
 
 ## Játékos karakterek - versenyre
 
-[Weid, Arel pap](./JK:-Weid,-arel-pap)
+[Kiryu, kardművész](./JK:-Kiryu,-Kardm%C5%B1v%C3%A9sz)
 
 [Raon, fejvadász](./JK:-Raon,-fejvad%C3%A1sz)
 
-[Kiryu, kardművész](./JK:-Kiryu,-Kardm%C5%B1v%C3%A9sz)
+[Weid, Arel pap](./JK:-Weid,-arel-pap)
