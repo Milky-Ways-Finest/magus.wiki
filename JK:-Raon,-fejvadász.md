@@ -92,13 +92,13 @@ Pszi - Mf (5.szinttől)
 ### Mágia, Pszi
 
 ```
-Ψp max: ⭕??
-Ψp akt: ⭕??,
+Ψp max: 25        (4(alap) + 3x3(Af) + 3x4(Mf))
+Ψp akt: 25, 11
 ```
 
 ```
-AME: ⭕??         (3(Aszt) + ⭕??(st) + ⭕??(din))
-MME: ⭕??         (5(Ake)  + ⭕??(st) + ⭕??(din))
+AME: 36           (3(Aszt) + 25(st) + 8(din))
+MME: 36           (5(Ake)  + 25(st) + 6(din))
 ```
 
 ### Felszerelés
