@@ -14,19 +14,15 @@ Tíz éven keresztül hajkurásztak egy ork totemet, ami megboríthatta volna a 
 Sólyomcsőr irányzat (Szférák: Élet, Természet)
 
 ### Harcértékek
-#### Hosszú kard
-```
-KÉ:41   TÉ:89   VÉ:131   SP:k10
-```
 
-#### Visszacsapó íj
 ```
-KÉ:38   CÉ:57   SP:k10
+Hosszú kard    - KÉ:41   TÉ:89   VÉ:131   SP:k10
 ```
-
-#### Tőr
 ```
-KÉ:40   TÉ:73   VÉ:107   SP:k6
+Visszacsapó íj - KÉ:38   CÉ:57     -      SP:k10
+```
+```
+Tőr            - KÉ:40   TÉ:73   VÉ:107   SP:k6
 ```
 
 ### Tulajdonságok
