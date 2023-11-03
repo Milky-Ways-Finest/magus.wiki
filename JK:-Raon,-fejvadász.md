@@ -51,8 +51,9 @@ Fp: 96    (7+12+77)
 
 ```
 KP: 51                (3(alap) + (7x5) + 10(ügy) + 3(int))
+ → 24 → xx
 
-1 fegyverismeret - Mf (kard)    (27 Kp)
+1 fegyverismeret (kard) - Mf                  (27 Kp)
 8 fegyverismeret - Af
 3 fegyver dobása - Af
 Ökölharc - Mf
