@@ -19,6 +19,12 @@ Kard, ???      - KÉ:56   TÉ:99   VÉ:149   SP:⭕k??
 ### Tulajdonságok
 
 ```
+Szoma:   4   (90) (átlag: 18)
+Psziché: 2   (56) (átlag: 14)
+Arany:   1   (100 arany)
+```
+
+```
 Erő: 17
 Ügyesség: 20
 Gyorsaság: 18
