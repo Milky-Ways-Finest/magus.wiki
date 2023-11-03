@@ -6,14 +6,23 @@
 **Származás**: vidék, Eren
 
 ## Előtörténet
-Fehér Tigris fejvadászklán\
-Erv-dwoon származású, vidéki, Eren-ből\
+Fehér Tigrisek fejvadászklán\
+Erv származású, vidéki, Eren-ből (+3KP világi képzetségek) \
 Háttérzene: [The Last Samurai - A Way of Life, Hans Zimmer](https://www.youtube.com/watch?v=Y1MrZUmMpZM)
 
 ### Harcértékek
 
 ```
-Kard, ???      - KÉ:56   TÉ:99   VÉ:149   SP:⭕k??
+Kard, hosszú      - KÉ:56   TÉ:99   VÉ:149   SP: 1k10 +3        1/kör
+```
+```
+Tőr               - KÉ: (10)   TÉ: (8)   VÉ: (2)   SP: 1k6 +3   2/kör
+```
+```
+Dobótőr           - KÉ:10   TÉ:11   VÉ:2   SP: 1k6 +3           2/kör
+```
+```
+Ököl              - KÉ:10   TÉ:10   VÉ:10   SP: 1k6 +3          2/kör
 ```
 
 ### Tulajdonságok
@@ -39,13 +48,13 @@ Asztrál: 13
 
 ## Alapértékek
 ```
-Hm/szint: 11               - sum: 77
+Hm/szint: 11(3)              - sum: 77
 Fp/szint: 11
 Kp/szint: 5
 
-KÉ: 45      (10 + 10+8   +17Hm)  (+fegyver:⭕ 6, +Mf: 5)
-TÉ: 75      (20 + 10+8+7 +30Hm)  (+fegyver:⭕14, +Mf:10)
-VÉ: 123     (75 + 10+8   +30Hm)  (+fegyver:⭕16, +Mf:10)
+KÉ: 45      (10 + 10+8   +17Hm)  
+TÉ: 75      (20 + 10+8+7 +30Hm)  
+VÉ: 123     (75 + 10+8   +30Hm)  
 CÉ: 10      ( 0 + 10)
 
 Ép: 14    (6+8)
@@ -56,16 +65,16 @@ Fp: 96    (7+7+5+(7x11))
 ### Képzettségek
 
 ```
-🔵KP: 51                (3(alap) + (7x5) + 10(ügy) + 3(int))
- → 24 ⭕elkölteni még 24-et⭕ → xx
+🔵KP: 54                (3(alap) + (7x5) + 10(ügy) + 3(int) + 3 erv származás)
+ →  ⭕elkölteni még 13-et⭕ → xx
  → ⭕100 aranyat még elkölteni
 
-1 fegyverismeret (kard) - Mf                  🔵(27 Kp)
+1 fegyverismeret (kard) - Mf                 🔵(27 Kp)
 8 fegyverismeret - Af
 3 fegyver dobása - Af
 Ökölharc - Mf
 Vakharc - Mf
-
+Pszi - Mf (5.szinttől)
 Úszás - Af
 Csapdaállítás - Af
 Futás - Af
@@ -73,6 +82,12 @@ Hátbaszúrás - Af
 Kötelékből szabadulás - Af
 Nyomolvasás/Eltűntetés - Af
 Álcázás/Álruha - Mf
+Lovaglás - Af                                🔵(1 Kp)
+Írás/olvasás - Af                            🔵(5 Kp)
+Hárítófegyver használat - Af                 🔵(8 Kp)
+Nyelvismeret:
+   erv(anyanyelv): 5
+   közös:          4
 
 Mászás 40%            (30 +10) 
 Esés:  25%            (15 +10)
@@ -81,7 +96,7 @@ Lopózás: 30%          (20 +10)
 Rejtőzködés: 35%      (25 +10)
 Csapdafelfedezés: 20% (10 +10)
 
-Pszi - Mf (5.szinttől)
+   %/szint20% (10%)
 ```
 
 ### Előnyök
