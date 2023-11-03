@@ -13,7 +13,7 @@ Háttérzene: [The Last Samurai - A Way of Life, Hans Zimmer](https://www.youtub
 ### Harcértékek
 
 ```
-Kard(?)    - KÉ:56   TÉ:99   VÉ:149   SP:k??
+Kard, ???      - KÉ:56   TÉ:99   VÉ:149   SP:k??
 ```
 
 ### Tulajdonságok
