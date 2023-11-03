@@ -16,7 +16,7 @@ Sólyomcsőr irányzat (Szférák: Élet, Természet)
 ## Értékek
 
 ```
-Hm/szint: 9     (TÉ: min +4)    - sum: 63
+Hm/szint: 10    (9+1(40 arany))    - sum: 70  (TÉ: min +4/szint)
 Fp/szint: 8
 Kp/szint: 10
 
@@ -90,18 +90,18 @@ Vallásismeret (Arel) - Mf
 Legendaismeret - Af
 Történelemismeret - Af
 Lélektan - Af
-Szakma (fafaragó) - Af             ( 2 KP)
-Sebgyógyítás - Mf                  (15 KP)
+Szakma (fafaragó) - Af                        ( 2 KP)
+Sebgyógyítás - Mf                             (15 KP)
 
 Herbalizmus - Af
 Időjóslás - Af
 Vadászat - Mf
 Erdőjárás - Mf
-Csapdaállítás - Mf                 (10 KP)
+Csapdaállítás - Mf                            (10 KP)
 Nyomolvasás/Eltűntetés - Af
 Solymászat (spec) - Mf
 
-Pszi - Mf  (Mf költség: 45/2 (Arel spec))  (23 KP, 1. szinten felvéve (23 KP-ból (KP alap + KP/Szint + Int 10 feletti) kijött))
+Pszi - Mf  (Mf költség: 45/2 (Arel spec))     (23 KP, 1. szinten felvéve (23 KP-ból (KP alap + KP/Szint + Int 10 feletti) kijött))
 ```
 
 ### Előnyök
@@ -110,7 +110,7 @@ Pszi - Mf  (Mf költség: 45/2 (Arel spec))  (23 KP, 1. szinten felvéve (23 KP-
 
 ### Hátrányok
 
-1 hátrányt ide!
+1 hátrányt ide! (Nincstelen)
 
 ### Rutinok
 
@@ -119,8 +119,14 @@ Pszi - Mf  (Mf költség: 45/2 (Arel spec))  (23 KP, 1. szinten felvéve (23 KP-
 ### Mágia, Pszi
 
 ```
-MP: 63          (7x9)
-Ψp: 33          (5 + 4x7)
+MP max: 63          (7x9)
+Ψp max: 33      (5 + 4x7)
+
+MP akt: 63,
+Ψp akt: 20,
+
+AME: 44         (1(Aszt) + 33(st) + 10(din))
+MME: 44         (8(Ake)  + 33(st) +  3(din))
 ```
 
 ### Felszerelés
