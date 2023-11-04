@@ -84,12 +84,12 @@ Nyomolvasás/Eltűntetés - Af
 Lovaglás - Af                                🔵(1 Kp)
 Írás/olvasás - Af                            🔵(5 Kp)
 Hárítófegyver használat - Af                 🔵(8 Kp)     alkarvédő +15 VÉ
-Szájrólolvasás - Af                          🔵(7 Kp)
-Hangutánzás - Af                             🔵(3 Kp)
+Szájrólolvasás - Af                          🔵(7 Kp)                           
 Belharc - Af                                 🔵(3 Kp)
 Nyelvismeret:
    erv(anyanyelv): 5
    közös:          4
+   toroni:         3                         🔵(3 Kp)
 
 Mászás 40%            (30 +10) 
 Esés:  25%            (15 +10)
