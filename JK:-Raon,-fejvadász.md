@@ -13,16 +13,16 @@ Háttérzene: [The Last Samurai - A Way of Life, Hans Zimmer](https://www.youtub
 ### Harcértékek
 
 ```
-Kard, hosszú      - KÉ:56   TÉ:99   VÉ:149   SP: 1k10 +3        1/kör
+Kard, hosszú      - KÉ:53   TÉ:104  VÉ:147/162   SP: 1k10 +3  1/kör
 ```
 ```
-Tőr               - KÉ: (10)   TÉ: (8)   VÉ: (2)   SP: 1k6 +3   2/kör
+Tőr               - KÉ:52   TÉ:88   VÉ:123/138   SP: 1k6 +3   2/kör
 ```
 ```
-Dobótőr           - KÉ:10   TÉ:11   VÉ:2   SP: 1k6 +3           2/kör
+Dobótőr           - KÉ:52   TÉ:91   VÉ:123/138   SP: 1k6 +3   2/kör
 ```
 ```
-Ököl              - KÉ:10   TÉ:10   VÉ:10   SP: 1k6 +3          2/kör
+Ököl              - KÉ:52   TÉ:90   VÉ:131/146   SP: 1k6 +3   2/kör
 ```
 
 ### Tulajdonságok
@@ -48,13 +48,13 @@ Asztrál: 13
 
 ## Alapértékek
 ```
-Hm/szint: 11(3)              - sum: 77
+Hm/szint: 11(4)              - sum: 77
 Fp/szint: 11
 Kp/szint: 5
 
-KÉ: 45      (10 + 10+8   +17Hm)  
-TÉ: 75      (20 + 10+8+7 +30Hm)  
-VÉ: 123     (75 + 10+8   +30Hm)  
+KÉ: 42      (10 + 10+8   +14Hm)  
+TÉ: 80      (20 + 10+8+7 +35Hm)  
+VÉ: 121     (75 + 10+8   +28Hm)  
 CÉ: 10      ( 0 + 10)
 
 Ép: 14    (6+8)
