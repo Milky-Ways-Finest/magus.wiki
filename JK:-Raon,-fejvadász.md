@@ -66,10 +66,9 @@ Fp: 96    (7+7+5+(7x11))
 
 ```
 🔵KP: 54                (3(alap) + (7x5) + 10(ügy) + 3(int) + 3 erv származás)
- →  ⭕elkölteni még 13-et⭕ → xx
- → ⭕100 aranyat még elkölteni
+→ ⭕100 aranyat még elkölteni
 
-1 fegyverismeret (kard) - Mf                 🔵(27 Kp)
+1 fegyverismeret (kard) - Mf                 🔵(27 Kp)    +5,+10,+10
 8 fegyverismeret - Af
 3 fegyver dobása - Af
 Ökölharc - Mf
@@ -84,7 +83,10 @@ Nyomolvasás/Eltűntetés - Af
 Álcázás/Álruha - Mf
 Lovaglás - Af                                🔵(1 Kp)
 Írás/olvasás - Af                            🔵(5 Kp)
-Hárítófegyver használat - Af                 🔵(8 Kp)
+Hárítófegyver használat - Af                 🔵(8 Kp)     alkarvédő +15 VÉ
+Szájrólolvasás - Af                          🔵(7 Kp)
+Hangutánzás - Af                             🔵(3 Kp)
+Belharc - Af                                 🔵(3 Kp)
 Nyelvismeret:
    erv(anyanyelv): 5
    közös:          4
