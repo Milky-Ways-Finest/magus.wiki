@@ -13,3 +13,5 @@ Cuccaink M.A.G.U.S. szerepjátékhoz.
 [Raon, fejvadász](./JK:-Raon,-fejvad%C3%A1sz)
 
 [Weid, Arel pap](./JK:-Weid,-arel-pap)
+
+[Ravon, bárd](./JK:-Ravon,-bárd)
