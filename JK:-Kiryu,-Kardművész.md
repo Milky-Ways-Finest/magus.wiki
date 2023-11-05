@@ -21,7 +21,7 @@ TÉ 97\
 VÉ 116\
 CÉ 10
 
-Fp 87 (Alap 8, Állóképesség 4, Akaraterő 2, 1-3. szint 11/szint, 4-7. szint 12/szint Bivaly rutin miatt)\
+Fp 95 (Alap 8, Állóképesség 4, Akaraterő 2, 1-3. szint 11/szint, 4-7. szint 12/szint Bivaly rutin miatt)\
 Ép 14 (alap 4, Egészség +8, Bivaly rutin +2)
 
 Slan kard (fegyverhasználat, pusztítás, fegyvertörés Mf)\
