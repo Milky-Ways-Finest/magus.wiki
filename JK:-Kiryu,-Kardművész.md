@@ -134,14 +134,25 @@ Bivaly (75 arany, 3. szinttől)
 ### Pszi
 Ψp: 40
 
-### Felszerelés
-Slan kard\
-Slan tőr\
-tőr\
-ló, könnyű harci\
-harci nyereg\
-patkó\
-Standard Kalandozó Csomag
+### Arany elosztás
+Elosztható: 500 arany
 
-Abbitacél Kardművész vért\
-Erő kesztyűje
++2 HM/szint: 40 arany
++5 Kp/szint: 120 arany
+Rutinok: Bivaly 75 arany
+Felszerelés: 265 arany
+
+### Felszerelés
+Slan kard   kaszt miatt megkapja induláskor\
+Slan tőr    kaszt miatt megkapja induláskor\
+Abbitacél Kardművész vért 100 arany (40*2,5)\
+Erő kesztyűje  160 arany\
+Standard Kalandozó Csomag (SKCS) 1,2 arany\
+ló, könnyű harci 3 arany\
+harci nyereg 0,5 arany\
+patkó 0,1 arany\
+nyeregtáska 0,1 arany
+gyeplő, kantár, zabla 0,015 arany\
+lópokróc 0,04 arany\
+tőr\
+
