@@ -11,9 +11,11 @@
 Nemesi származás, hatodik gyermek, negyedik fiú. Magányos Shien-shu mestert fizetett az apja. Szerelem miatt lett kalandozó.
 
 ## Értékek
-Hm/szint 10\
-Fp/szint 12\
+```
+Hm/szint 10
+Fp/szint 12
 Kp/szint 10
+```
 
 KÉ 30\
 TÉ 97\
