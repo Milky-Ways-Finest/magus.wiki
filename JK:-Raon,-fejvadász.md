@@ -8,7 +8,7 @@
 ## Előtörténet
 Fehér Tigrisek fejvadászklán\
 Erv származású, vidéki, Eren-ből (+3KP világi képzetségek) \
-Háttérzene: [The Last Samurai - A Way of Life, Hans Zimmer](https://www.youtube.com/watch?v=Y1MrZUmMpZM)
+Háttérzene: [The Last Samurai - A Way of Life, Hans Zimmer](https://www.youtube.com/watch?v=Vp6_Rjxs9U8)
 
 ### Harcértékek
 
