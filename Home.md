@@ -14,4 +14,4 @@ Cuccaink M.A.G.U.S. szerepjátékhoz.
 
 [Weid, Arel pap](./JK:-Weid,-arel-pap)
 
-[Del, bárd](./JK:-Ravon,-bárd)
+[Del, bárd](./JK:-Del,-bárd)
