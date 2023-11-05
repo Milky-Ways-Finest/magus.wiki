@@ -153,6 +153,6 @@ harci nyereg 0,5 arany\
 patkó 0,1 arany\
 nyeregtáska 0,1 arany
 gyeplő, kantár, zabla 0,015 arany\
-lópokróc 0,04 arany\
-tőr\
+lópokróc 0,004 arany\
+tőr
 
