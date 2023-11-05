@@ -21,8 +21,8 @@ TÉ 97\
 VÉ 116\
 CÉ 10
 
-Fp 88\
-Ép 14
+Fp 87 (Alap 8, Állóképesség 4, Akaraterő 2, 1-3. szint 11/szint, 4-7. szint 12/szint Bivaly rutin miatt)\
+Ép 14 (alap 4, Egészség +8, Bivaly rutin +2)
 
 Slan kard (fegyverhasználat, pusztítás, fegyvertörés Mf)\
 Tám 1 Sp 1k10+2(+1K6 túlütés esetén) TÉ 30 VÉ 22 KÉ 13 Túlütés küszöb 40
@@ -124,36 +124,6 @@ Ugrás       125%     10% alap, +10% Ügyesség bónusz, elosztva 105%
 Kötéltánc   40%      20% alap, +10% Ügyesség bónusz, elosztva 10%
 ```
 
-
-Ökölharc                     Af\
-Birkózás                     Af\
-Vakharc                      Mf\
-Fegyverhasználat (Slan kard) Mf\
-Pusztítás (Slan kard)        Mf\
-Fegyverhasználat (Slan tőr)  Mf\
-Fegyverhasználat (tőr)       Af\
-Kétkezes harc                Mf\
-Harcművészet                 Shien-shu\
-Fegyvertörés (Slan kard)     Mf\
-Hadvezetés                   Af\
-Pszí                         Slan-út\
-Etikett                      Af\
-Lovaglás                     Mf\
-Úszás                        Af\
-Futás                        Af\
-Szexuális kultúra            Af\
-Erv                          Af 5\
-Közös                        Af 4\
-Írás/olvasás                 Af\
-Kúltúra (Tiadlan)            Af
-
-Mászás     20%\
-Esés       51%\
-Ugrás      125%\
-Kötéltánc  30%
-
-+10% Délsarok
-+10 Kp magányos mester
 
 ### Előnyök
 Veszélyérzék (Nemesi származás miatt +1 Előny)
