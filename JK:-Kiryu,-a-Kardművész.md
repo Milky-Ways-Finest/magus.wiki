@@ -2,7 +2,7 @@
 **Kaszt**: Kardművész\
 **Szint**: 7\
 **Faj**: Ember\
-**Jellem**: Rend\
+**Jellem**: Rend-Élet\
 **Származás**: Tiadlan, Északi szövetség\
 **Csillagjegy**: Délsarok
 
