@@ -10,6 +10,8 @@
 
 ## Előtörténet
 
+Erigow-ból, Ervider tartományból származik. 
+
 ## Fegyverek
 
 
@@ -158,17 +160,22 @@ Kivert bőr mellvért (2 SFÉ) | 4e | 0.4
 Dárda | 5e | 0.5
 Tőr (2db) | 2 x 1e | 0.2
 Dobótőr (10db) | 1e 50r | 1.5
+Nyilak |   |  
 Kardhüvely | 2e | 0.2
 Tegez | 150r | 0.15
 Tőrhüvely (2db) | 1e | 0.2
 Ló, könnyű harci | 3a | 3
 Keményített bőr alkar- és lábszárvédők | 5e | 0.5
-SKCS | 1a 2e | 1.2  
+SKCS | 1a 2e | 1.2
+Gyeplő, kantár, zabla | 15r | 0.015
+Nyereg, utazó | 150r | 0.15
+Nyeregtáska | 1e | 1
+Patkó és patkolás | 1e | 0.1
 Rúnakard (63 Mp, a meglévő, alapfelszerelés hosszú kardot rúnásítottam) | 90 | 90
 Rejtőzés köpenye | 75x2 | 150
- | |
-Összesen elköltve | | 252.615 arany
-Költőpénz maradt | | 12 arany 7 ezüst 38 réz
+  |   |  
+Összesen elköltve  |   | 252.615
+Költőpénz maradt |   | 12.7385
 
 
 SKCS tartalma:
