@@ -12,6 +12,16 @@
 
 Erigow-ból, Ervider tartományból származik. 
 
+Születési neve Delinor bel Isthanawir, de jó ideje Delinor De’Varian néven járja Ynevet. Ismerik “A lápi karógébics” vagy “Gébics” néven, elsősorban a tartományban és környékén. Beceneve a barátai számára Del.
+
+Apja az Erigow alapítási előtti kyr hagyományokat feléleszteni kívánó, őskonzervatív nemes. Delinor a fattya, de a nevére vette. Delinor anyja egy szolga volt, akit az apja rabul ejtett. Delinornak nemesi sarjnak megfelelő nevelést és képzést biztosított, de a lovagi útra nem találta méltónak a szolgavérű fattyát, ezért az udvari csepűrágók egyikével képeztette. 
+
+Delinor mestere olyan bárd, aki egy kevesek által gyakorolt bárdiskolát képvisel: Del apjához hasonlóan a kyr gyökerekben talált értékekre. A bárd testvériség neve a Vörösvércsék, a napnyugtakor vadászó, az esti sötét lepléből támadó dalosmadarak után. Szokták őket hívni az Éj dalnokainak is. Az egykori Kyriában gyökeredző zenészszövetség tagjai a rejtőzködés mesterei. Azért róják Ynev útjait, mert úgy tekintenek magukra, akiknek az a feladatuk, hogy a kevésbé dicső tetteket végrehajtsák a legendás hősök helyett, s az ő lelkiismeretük makulátlan maradhasson, a róluk szóló legendák és dalok pedig tisztán csenghessenek. Nem riadnak vissza az orgyilkosságtól, de nem egyszer csupán kisebb kellemetlenségek eltakarítását vállalják magukra. A tevékenységük a nagy kalandozók tudta nélkül zajlik, őket nem éneklik meg vándordalnokok sem a kocsmák félhomályában. Csöndben és alázattal végzik a munkájukat.
+
+Miután Erigow-ban kitudódott, hogy Isthanawir rabszolgákat tart, megfosztották a nemesi címétől, így fia is számkivetetté és címétől fosztottá vált. 
+
+Miután utcára került, jelentős vagyonával és jó képességeivel igen hamar be tudta magát hízelegni egy vándor kalandozócsapatba, akiket egy Arel-pap vezetett (Weid mestere). Itt ismerkedett össze Weiddel. 
+
 ## Fegyverek
 
 
