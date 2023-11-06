@@ -114,6 +114,7 @@ Ismert varázslatok száma: 35+k10 = 39
 | Futás | Af | |
 | Hamiskártya | Mf | |
 | Hangutánzás | Mf | (13 szabad Kp) |
+| Hátbaszúrás | Af | |
 | Helyismeret (Erigow) | 60% | (kaszt alap) |
 | Idomítás | Af | (8Kp - 5 Kp ÜGY, 3 Kp erv) |
 | Írás/olvasás | Af | |
