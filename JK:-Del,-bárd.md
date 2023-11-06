@@ -142,12 +142,12 @@ Ismert varázslatok száma: 35+k10 = 39
 | Mászás: | 55% | (25% + 25% szintenkénti % + 5 ÜGY) |
 | Esés: | 50% | (5% + 40% szintenkénti % + 5 ÜGY) |
 | Ugrás: | 90% | (10% + 75% szintenkénti % + 5 ÜGY) |
-| Lopózás: | 84% | (20% + 35% szintenkénti % + 8x3 vásárolt Kp-ból) + 5 ÜGY) |
+| Lopózás: | 99% | (20% + 50% szintenkénti % + 8x3 vásárolt Kp-ból) + 5 ÜGY) |
 | Rejtőzködés: | 40% | (10 + 25% szintenkénti % + 5 ÜGY) |
 | Kötéltánc: | 10% | (5 + 5 ÜGY) |
 | Zsebmetszés: | 10% | (5 + 5 ÜGY) |
 | Csapdafelfedezés: | 70% | (10% + 55% szintenkénti % + 5 ÜGY) |
-| Titkosajtó keresés: | 80% | (5% + 70% szintenkénti % + 5 ÜGY) |
+| Titkosajtó keresés: | 65% | (5% + 55% szintenkénti % + 5 ÜGY) |
 
 ## Felszerelés
 
