@@ -3,11 +3,11 @@
 **Szint**: 7\
 **Faj**: Ember, erv\
 **Jellem**: Élet\
-**Származás**: Erigow, Északi szövetség
+**Származás**: Erigow, Ervider, Északi szövetség
 
 ## Előtörténet
 
-Erigowból származó, nincstelen utcagyerek volt egy erdős faluban a Seoxla-hegység lankás vidékén, Erwider megyében. Egy nap egy Arel pap és kísérete haladt át, Weidet teljesen lenyűgözték a vad és pompás társaság tagjai. Mikor azok az erdőbe távoztak, ő utánuk osonkodott (_Sorsszerű találkozás_). Napokig követte őket, végül egy kisebb csetepatéban a helyi ork törzzsek őt is kiszagolták és a papnak kellett megmentenie. Szárnyai alá vette és Arel kegyelmébe ajánlotta (_Magányos mester: +10 KP_).
+Erigowból származó, nincstelen utcagyerek volt egy erdős faluban a Seoxla-hegység lankás vidékén, Ervider megyében. Egy nap egy Arel pap és kísérete haladt át, Weidet teljesen lenyűgözték a vad és pompás társaság tagjai. Mikor azok az erdőbe távoztak, ő utánuk osonkodott (_Sorsszerű találkozás_). Napokig követte őket, végül egy kisebb csetepatéban a helyi ork törzzsek őt is kiszagolták és a papnak kellett megmentenie. Szárnyai alá vette és Arel kegyelmébe ajánlotta (_Magányos mester: +10 KP_).
 
 Tíz éven keresztül hajkurásztak egy ork totemet, ami megboríthatta volna a terület erőegyensúlyát. A végső harcban Weid mestere életét vesztette, de a veszélyt sikerült elhárítani.
 
