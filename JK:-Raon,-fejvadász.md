@@ -3,7 +3,10 @@
 **Szint**: 7\
 **Faj**: ember\
 **Jellem**: rend\
-**Származás**: vidék, Eren
+**Származás**: nincstelen, Eren\
+**Csillagjegy**: Rusenor Trónusa (asztrál próbát kétszer tehet)
+**Neveltetés**: Klán
+**Kalandozóvá válás**: ...
 
 ## Előtörténet
 Fehér Tigrisek fejvadászklán\
@@ -68,9 +71,11 @@ Fp: 96    (7+7+5+(7x11))
 🔵KP: 54                (3(alap) + (7x5) + 10(ügy) + 3(int) + 3 erv származás)
 → ⭕100 aranyat még elkölteni
 
-1 fegyverismeret (kard) - Mf                 🔵(27 Kp)    +5,+10,+10
+1 fegyverismeret (h.kard) - Mf                 🔵(27 Kp)    +5,+10,+10
 8 fegyverismeret - Af
+    (tőr, rövidkard, szablya, fejv kard, tőrkard, dárda, hosszú bot, buzogány)
 3 fegyver dobása - Af
+    (dobótőr, slan csillag, tőr)
 Ökölharc - Mf
 Vakharc - Mf
 Pszi - Mf (5.szinttől)
@@ -91,27 +96,27 @@ Nyelvismeret:
    közös:          4
    toroni:         3                         🔵(3 Kp)
 
-Mászás 40%            (30 +10) 
-Esés:  25%            (15 +10)
-Ugrás: 25%            (15 +10)
-Lopózás: 30%          (20 +10)
-Rejtőzködés: 35%      (25 +10)
-Csapdafelfedezés: 20% (10 +10)
+Mászás: 90%
+Esés: 40%
+Ugrás: 40%
+Lopózás: 90%
+Rejtőzködés: 70% (származás bónusz +20)
+Csapdafelfedezés: 65%
 
    %/szint20% (10%)
 ```
 
 ### Előnyök
 
-⭕Választani az Aranymetszés doksiból.
+    Mágiatűrés - mentális, 15E
 
 ### Hátrányok
 
-⭕Választani az Aranymetszés doksiból.
+    Allergia
 
 ### Rutinok
 
-⭕Választani az Aranymetszés doksiból.
+    (nincs)
 
 ### Mágia, Pszi
 
@@ -127,15 +132,24 @@ MME: 36           (5(Ake)  + 25(st) + 6(din))
 
 ### Felszerelés
 
-Standard Kalandozó Csomag\
-Kard ⭕?\
-Dobótőrök ⭕?\
-⭕Beírni a többit
+Hosszú kard
+Sodronying (4 SFÉ; 0 MGT)
+Tőr
+Dobótőr (6db)
+Kardhüvely
+Tőrhüvely
+Ló, könnyű harci
+Acél alkar- és lábszárvédők
+SKCS
+Gyeplő, kantár, zabla
+Nyereg, utazó
+Nyeregtáska
+Patkó és patkolás
 
 ### Kérdések
 
 1. **Hogyan bulikázik?** Nem nagyon, szigorú princípiumok szerint él.
 
-2. **Hogyan viszonyul a szerelem testi és lelki formáihoz?**  ⭕választ ide
+2. **Hogyan viszonyul a szerelem testi és lelki formáihoz?**  nem tartja fontosnak, de néha rátőr hogy nagyon kéne
 
 3. **Hogyan közlekedik?**  Lovon.
