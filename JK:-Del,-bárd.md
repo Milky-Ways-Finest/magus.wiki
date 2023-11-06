@@ -186,7 +186,7 @@ Rúnakard (63 Mp, a meglévő, alapfelszerelés hosszú kardot rúnásítottam) 
 Rejtőzés köpenye | 75x2 | 150
   |   |  
 Összesen elköltve  |   | 252.615
-Költőpénz maradt |   | 12.7385
+Költőpénz maradt |   | 12 arany 7 ezüst 38 réz
 
 
 SKCS tartalma:
