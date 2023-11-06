@@ -6,6 +6,8 @@
 **Származás**: Tiadlan, Északi szövetség\
 **Csillagjegy**: Délsarok
 
+![https://github.com/Milky-Ways-Finest/magus/blob/main/Komaki%20no%20Kiryu.jpg]
+
 ## Előtörténet
 
 Nemesi származás, hatodik gyermek, negyedik fiú. Magányos Shien-shu mestert fizetett az apja. Szerelem miatt lett kalandozó.
