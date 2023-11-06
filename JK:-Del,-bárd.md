@@ -30,8 +30,8 @@ Fegyver | T/k | KÉ | TÉ | VÉ | CÉ | Sebzés
 -- | -- | -- | -- | -- | -- | --
 Hosszú kard (rúnamágikus) | 1  | 8  | 19  | 21  |  | 1k10+1  
 Dárda (hajítva is) | 1 | 8 | 13+5 (csillagzat) | 5 |   | 1k6+1
-Tőr | 2 | 10+4 (csillagzat) | 8 | 2 | 0 | 1k6
-Dobótőr | 2 | 10+4 (csillagzat) | 11 | 2 | 0 | 1k6
+Tőr | 2 | 10-4 (csillagzat) | 8 | 2 | 0 | 1k6
+Dobótőr | 2 | 10-4 (csillagzat) | 11 | 2 | 0 | 1k6
 Íj, hosszú | 2 | 4 | 0 | 0 | 6 (táv: 110) | 1k6+1
 
 
