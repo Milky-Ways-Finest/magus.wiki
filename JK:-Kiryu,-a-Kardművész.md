@@ -66,7 +66,7 @@ Erő           18\
 Gyorsaság     20\
 Állóképesség  14\
 Egészség      18\
-Szépség       19\
+Szépség       18\
 Akaraterő     12\
 Intelligencia 14\
 Asztrál       12\
