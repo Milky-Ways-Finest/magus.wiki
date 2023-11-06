@@ -6,7 +6,7 @@
 **Származás**: Tiadlan, Északi szövetség\
 **Csillagjegy**: Délsarok
 
-![https://github.com/Milky-Ways-Finest/magus/blob/main/Komaki%20no%20Kiryu.jpg]
+![](https://github.com/Milky-Ways-Finest/magus/blob/main/Komaki%20no%20Kiryu.jpg)
 
 ## Előtörténet
 
