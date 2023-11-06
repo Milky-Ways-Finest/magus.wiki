@@ -1,4 +1,4 @@
-**Neve**: Kiryu (munkanév)\
+**Neve**: Komaki no Kiryu
 **Kaszt**: Kardművész\
 **Szint**: 7\
 **Faj**: Ember\
