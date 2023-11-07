@@ -10,7 +10,7 @@ Cuccaink M.A.G.U.S. szerepjátékhoz.
 
 ## Játékos karakterek - versenyre
 
-[Kiryu, kardművész](./JK:-Kiryu,-Kardm%C5%B1v%C3%A9sz)
+[Kiryu, kardművész](./JK:-Kiryu,-a-Kardm%C5%B1v%C3%A9sz)
 
 [Raon, fejvadász](./JK:-Raon,-fejvad%C3%A1sz)
 
