@@ -28,11 +28,11 @@ Miután utcára került, jelentős vagyonával és jó képességeivel igen hama
 
 Fegyver | T/k | KÉ | TÉ | VÉ | CÉ | Sebzés
 -- | -- | -- | -- | -- | -- | --
-Hosszú kard (rúnamágikus) | 1  | 8  | 19  | 21  |  | 1k10+1  
-Dárda (hajítva is) | 1 | 8 | 13+5 (csillagzat) | 5 |   | 1k6+1
-Tőr | 2 | 10-4 (csillagzat) | 8 | 2 | 0 | 1k6
-Dobótőr | 2 | 10-4 (csillagzat) | 11 | 2 | 0 | 1k6
-Íj, hosszú | 2 | 4 | 0 | 0 | 6 (táv: 110) | 1k6+1
+Hosszú kard (rúnamágikus) | 1  | 30+8 = 38  | 50+19 = 69  | (99/117)+21  |  | 1k10+1  
+Dárda (hajítva is) | 1 | 30+8 = 38 | 50+13+5 (csillagzat) = 68 | (99/117)+5 |   | 1k6+1
+Tőr | 2 | 30+10-4 (csillagzat) = 36 | 50+8 = 58 | (99/117)+2 = 101/119 | 0 | 1k6
+Dobótőr | 2 | 30+10-4 (csillagzat) = 36 | 50+11 = 61 | (99/117)+2 = 101/119 | 0 | 1k6
+Íj, hosszú | 2 | 30+4 = 34 | 0 | 0 |  37+6 (táv: 110) | 1k6+1
 
 
 
